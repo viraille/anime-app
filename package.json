@@ -1,0 +1,38 @@
+{
+  "name": "anime-app",
+  "version": "1.0.0",
+  "description": "Client desktop pour anime-sama",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "@ghostery/adblocker-electron": "^2.20.3",
+    "cross-fetch": "^4.1.0"
+  },
+  "allowScripts": {
+    "electron@45.7.0": true
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.viraille.animeapp",
+    "productName": "Anime App",
+    "electronDist": "node_modules/electron/dist",
+    "directories": {
+      "output": "dist-app"
+    },
+    "files": [
+      "main.js",
+      "package.json",
+      "build/icon.png"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    }
+  }
+}
